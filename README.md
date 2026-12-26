@@ -1,5 +1,7 @@
 # File Management System
 
+[![CI](https://github.com/Niazul11/os-file-management-system/actions/workflows/ci.yml/badge.svg)](https://github.com/Niazul11/os-file-management-system/actions/workflows/ci.yml)
+
 **A menu-driven file manager for the terminal, written in Bash**
 
 An operating systems course project. It covers everyday file work, such as browsing, creating, copying, moving, searching and deleting, through a numbered menu, so no command has to be memorised.
