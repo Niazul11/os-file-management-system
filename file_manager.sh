@@ -17,7 +17,7 @@ show_header() {
     clear
     now=$(date +"%Y-%m-%d %H:%M:%S")
     echo "╔═══════════════════════════════════════════════════════════════════════╗"
-    echo "║                           FILE MANAGEMENT SYSTEM                          ║"
+    echo "║                        FILE MANAGEMENT SYSTEM                         ║"
     echo "╚═══════════════════════════════════════════════════════════════════════╝"
     echo " "
     echo " Location : $(pwd)"
@@ -229,14 +229,17 @@ rename_file() {
     read -r new
     [ -z "$new" ] && { msg_err "New name required."; return; }
 
-    if [[ "$new" == "/" ]]; then
+    if [[ "$new" == */* ]]; then
         final="$new"
     else
         final="$(dirname "$real_old")/$new"
     fi
 
-    mv "$real_old" "$final"
-    msg_ok "Renamed to: $final"
+    if mv -i "$real_old" "$final"; then
+        msg_ok "Renamed to: $final"
+    else
+        msg_err "Rename failed."
+    fi
 }
 
 edit_file() {
