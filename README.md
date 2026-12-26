@@ -35,7 +35,7 @@ An operating systems course project. It covers everyday file work, such as brows
 | View content | Print a text file; binary files are refused |
 | Copy | Copy a file, asking before it replaces another one |
 
-If a name is not in the current folder, the program looks for it in the subfolders and uses the first match. The delete option shows the full path before it asks, so read it before you answer. Deleted files do not go to a recycle bin.
+If a name is not in the current folder, the program looks for it in the subfolders and uses the first match. The delete option shows the path it found before it asks, so read it before you answer. Deleted files do not go to a recycle bin.
 
 ## Run
 
