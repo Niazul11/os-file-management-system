@@ -1,0 +1,19 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Static check
+        run: shellcheck --severity=warning --exclude=SC2010 file_manager.sh
+      - name: Run the menu tests
+        run: bash tests/test_menu.sh
