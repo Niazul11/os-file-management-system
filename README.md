@@ -53,3 +53,7 @@ chmod +x file_manager.sh
 ## Author
 
 **Md. Niazul Islam Naim** · [Portfolio](https://niazulnaimportfolio.vercel.app) · [GitHub](https://github.com/Niazul11)
+
+## License
+
+[MIT](LICENSE)
